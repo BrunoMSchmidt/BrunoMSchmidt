@@ -32,9 +32,9 @@
 <text x="40" y="242" class="tit">Paraíso/SC · classe Full-stack</text>
 
 <text x="40" y="276" class="rot">XP → NV 6</text>
-<text x="290" y="276" class="sub" text-anchor="end">faltam 246 dias</text>
+<text x="290" y="276" class="sub" text-anchor="end">faltam 245 dias</text>
 <rect x="40" y="284" width="250" height="10" rx="5" fill="#eaeef2"/>
-<rect x="40" y="284" width="82.0" height="10" rx="5" fill="#b7791f" class="xp"/>
+<rect x="40" y="284" width="82.7" height="10" rx="5" fill="#b7791f" class="xp"/>
 
 <text x="40" y="326" class="sec">PASSIVAS</text>
 <rect x="40" y="338" width="78.4" height="24" rx="12" fill="none" stroke="#d0d7de"/>
@@ -56,7 +56,7 @@
     </g><g class="in" style="animation-delay:0.35s">
       <rect x="330" y="122" width="245" height="70" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
       <text x="346" y="144" class="rot">COMBO</text>
-      <text x="346" y="172" class="val">41d</text>
+      <text x="346" y="172" class="val">0d</text>
       <text x="559" y="172" class="sub" text-anchor="end">recorde: 41 dias seguidos</text>
     </g><g class="in" style="animation-delay:0.45000000000000007s">
       <rect x="590" y="122" width="245" height="70" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
@@ -94,5 +94,5 @@
     </g>
 
 <circle cx="814" cy="26" r="4" fill="#3fb950" class="pulso"/>
-<text x="804" y="30" class="sub" text-anchor="end">atualizado 28/11/2026</text>
+<text x="804" y="30" class="sub" text-anchor="end">atualizado 29/11/2026</text>
 </svg>
