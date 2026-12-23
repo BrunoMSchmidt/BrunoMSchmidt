@@ -32,9 +32,9 @@
 <text x="40" y="242" class="tit">Paraíso/SC · classe Full-stack</text>
 
 <text x="40" y="276" class="rot">XP → NV 6</text>
-<text x="290" y="276" class="sub" text-anchor="end">faltam 222 dias</text>
+<text x="290" y="276" class="sub" text-anchor="end">faltam 221 dias</text>
 <rect x="40" y="284" width="250" height="10" rx="5" fill="#21262d"/>
-<rect x="40" y="284" width="98.4" height="10" rx="5" fill="#f0b429" class="xp"/>
+<rect x="40" y="284" width="99.1" height="10" rx="5" fill="#f0b429" class="xp"/>
 
 <text x="40" y="326" class="sec">PASSIVAS</text>
 <rect x="40" y="338" width="78.4" height="24" rx="12" fill="none" stroke="#30363d"/>
@@ -94,5 +94,5 @@
     </g>
 
 <circle cx="814" cy="26" r="4" fill="#3fb950" class="pulso"/>
-<text x="804" y="30" class="sub" text-anchor="end">atualizado 22/12/2026</text>
+<text x="804" y="30" class="sub" text-anchor="end">atualizado 23/12/2026</text>
 </svg>
